@@ -26,3 +26,8 @@ Thumbs.db
 # Test coverage / artifacts
 /coverage/
 /test-results/
+
+# Local environment / secrets. Never commit.
+.env
+.env.*
+!.env.example
